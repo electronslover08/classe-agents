@@ -1,0 +1,9 @@
+{
+  "name": "avancee-agents",
+  "version": "1.0.0",
+  "description": "Une salle de classe en pixels à côté de la conversation : Claude est le prof, chaque agent a sa table, sa tâche et sa progression",
+  "author": { "name": "electronslover08" },
+  "repository": "https://github.com/electronslover08/classe-agents",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

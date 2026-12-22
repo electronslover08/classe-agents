@@ -1,0 +1,5 @@
+{
+  "name": "classe-agents",
+  "owner": { "name": "electronslover08" },
+  "plugins": [{ "name": "avancee-agents", "source": "./" }]
+}
